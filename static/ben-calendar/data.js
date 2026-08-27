@@ -28,7 +28,7 @@ Calendar:
     - Name: Catechism, Confirmation Practice, and hosting Coffee Hour
       Date: 2027-04-04
   - Color: Blue
-    - Name: Soccer (MWF 4:45-6:15pm)
+    - Name: Soccer (MWF 5:00-6:00pm)
       Dates:
         - 2026-08-31
         - 2026-09-02
