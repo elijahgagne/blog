@@ -1,7 +1,33 @@
 const yamlString = `
 Calendar:
-  - Color: Yellow
   - Color: Purple
+    - Name: Soccer Home vs Windsor - 5pm
+      Date: 2026-09-16
+    - Name: Soccer Home vs Hanover - 5pm
+      Date: 2026-09-21
+    - Name: Soccer Away vs Woodstock Prosper School - 5pm
+      Date: 2026-09-25
+    - Name: Soccer Away vs Hanover Richmond MS - 5pm
+      Date: 2026-09-28
+    - Name: Soccer Away vs Windsor Fairgrounds - 5pm
+      Date: 2026-10-01
+    - Name: Soccer Away vs Lebanon Civic Field - 10am
+      Date: 2026-10-03
+    - Name: Soccer Away vs Hartland Elementary School - 5pm (Just 1 game of 7v7)
+      Date: 2026-10-06
+    - Name: Soccer Home vs Lyme - 5pm
+      Date: 2026-10-09
+    - Name: Soccer Home vs Lebanon
+      Date: 2026-10-16
+    - Name: Soccer Home vs Woodstock - 4:45pm
+      Date: 2026-10-19
+    - Name: Soccer Home vs. Hartland - 4:45pm (just 1 game of 7v7)
+      Date: 2026-10-20
+    - Name: Soccer Home vs. Plainfield - 5pm (just 1 game of 7v7)
+      Date: 2026-10-21
+    - Name: Soccer Away vs Plainfield Hughes Field - 11:00am (just 1 game of 7v7)
+      Date: 2026-10-24
+  - Color: Yellow
     - Name: Catechism and hosting Coffee Hour
       Dates:
         - 2026-09-20
