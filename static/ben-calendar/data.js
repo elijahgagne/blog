@@ -80,6 +80,32 @@ Calendar:
         - 2026-10-19
         - 2026-10-21
         - 2026-10-23
+  - Color: Purple
+    - Name: Basketball Away vs Windsor - 6pm
+      Date: 2026-12-15
+    - Name: Basketball Home vs Rivendell - 6:30pm
+      Date: 2026-12-18
+    - Name: Basketball Away vs Mascoma - 6:15pm
+      Date: 2027-01-06
+    - Name: Basketball Home vs Woodstock - 6:30pm
+      Date: 2027-01-15
+    - Name: Basketball Home vs Lebanon - 7pm
+      Date: 2027-01-25
+    - Name: Basketball Home vs Plainfield - 6pm
+      Date: 2027-01-29
+    - Name: Basketball Away vs Lebanon - 6:30pm
+      Date: 2027-02-05
+    - Name: Basketball Home vs Windsor - 5:30pm
+      Date: 2027-02-10
+    - Name: Basketball Home vs Hartford - 5:30pm
+      Date: 2027-02-12
+    - Name: Basketball Away vs Claremont - 11am
+      Date: 2027-02-13
+    - Name: Basketball Home vs Claremont - 6:30pm
+      Date: 2027-02-17
+    - Name: Basketball Home vs Hanover - 12pm
+      Date: 2027-02-20
+  - Color: Blue
     - Name: Basketball (MWF 6:30-7:30pm)
       Dates:
         - 2026-11-23
@@ -94,27 +120,18 @@ Calendar:
         - 2026-12-11
         - 2026-12-14
         - 2026-12-16
-        - 2026-12-18
         - 2027-01-04
-        - 2027-01-06
         - 2027-01-08
         - 2027-01-11
         - 2027-01-13
-        - 2027-01-15
         - 2027-01-18
         - 2027-01-20
         - 2027-01-22
-        - 2027-01-25
         - 2027-01-27
-        - 2027-01-29
         - 2027-02-01
         - 2027-02-03
-        - 2027-02-05
         - 2027-02-08
-        - 2027-02-10
-        - 2027-02-12
         - 2027-02-15
-        - 2027-02-17
         - 2027-02-19
   - Color: Green
   - Color: Red
